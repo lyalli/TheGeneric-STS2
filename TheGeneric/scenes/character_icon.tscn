@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Texture2D" uid="uid://1ltacfkv17ap" path="res://TheGeneric/images/character_icon.png" id="1"]
+
+[node name="TheGenericIcon" type="TextureRect"]
+texture = ExtResource("1")
+expand_mode = 1
+stretch_mode = 5

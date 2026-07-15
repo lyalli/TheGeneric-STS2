@@ -1,0 +1,17 @@
+{
+  "id": "TheGeneric",
+  "name": "The Generic",
+  "author": "Lyalli",
+  "description": "A fully-populated template character whose every card is named after its design slot. Fork and flesh out.",
+  "version": "v0.2.0",
+  "min_game_version": "0.108.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.3.5"
+    }
+  ],
+  "affects_gameplay": true
+}

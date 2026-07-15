@@ -1,0 +1,9 @@
+<Project>
+    <PropertyGroup>
+        <!-- Path to your Godot executable for building the .pck file -->
+        <GodotPath>C:/path/to/your/godot/MegaDot_v4.5.1-stable_mono_linux.x86_64</GodotPath>
+
+        <!-- You can optionally override Sts2Path here if the auto-discovery fails -->
+        <!-- <Sts2Path>C:/Program Files (x86)/Steam/steamapps/common/Slay the Spire 2</Sts2Path> -->
+    </PropertyGroup>
+</Project>

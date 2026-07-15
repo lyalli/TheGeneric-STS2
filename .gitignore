@@ -1,0 +1,12 @@
+# Godot
+.godot/
+**/*.uid
+**/*.import
+
+# C# and .NET
+bin/
+obj/
+*.user
+
+# Local User Configurations
+Directory.Build.props

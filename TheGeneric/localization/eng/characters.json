@@ -1,0 +1,16 @@
+{
+  "THEGENERIC-THE_GENERIC_CHARACTER.title": "The Generic",
+  "THEGENERIC-THE_GENERIC_CHARACTER.titleObject": "The Generic",
+  "THEGENERIC-THE_GENERIC_CHARACTER.description": "A walking design template.\nEvery card a slot.\nEvery slot a question.",
+  "THEGENERIC-THE_GENERIC_CHARACTER.pronounObject": "them",
+  "THEGENERIC-THE_GENERIC_CHARACTER.pronounSubject": "they",
+  "THEGENERIC-THE_GENERIC_CHARACTER.pronounPossessive": "their",
+  "THEGENERIC-THE_GENERIC_CHARACTER.possessiveAdjective": "their",
+  "THEGENERIC-THE_GENERIC_CHARACTER.aromaPrinciple": "[sine][color=#999999]Fill in the blank...[/color][/sine]",
+  "THEGENERIC-THE_GENERIC_CHARACTER.banter.alive.endTurnPing": "What archetype am I again?",
+  "THEGENERIC-THE_GENERIC_CHARACTER.banter.dead.endTurnPing": "...",
+  "THEGENERIC-THE_GENERIC_CHARACTER.eventDeathPrevention": "A placeholder lives on.",
+  "THEGENERIC-THE_GENERIC_CHARACTER.goldMonologue": "Gold.\nA resource.\nNoted.",
+  "THEGENERIC-THE_GENERIC_CHARACTER.cardsModifierTitle": "Generic Cards",
+  "THEGENERIC-THE_GENERIC_CHARACTER.cardsModifierDescription": "Generic cards will now appear in rewards and shops."
+}
